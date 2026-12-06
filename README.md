@@ -1,5 +1,6 @@
 # ArbitraX MCP Client
 
+[![npm version](https://img.shields.io/npm/v/arbitrax-mcp.svg)](https://www.npmjs.com/package/arbitrax-mcp)
 [![Glama Discovery](https://glama.ai/mcp/servers/inprotechve/arbitrax-mcp/badge)](https://glama.ai/mcp/servers/inprotechve/arbitrax-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -55,7 +56,7 @@ Configure ArbitraX with your API Key for unlimited seamless access:
   "mcpServers": {
     "arbitrax": {
       "command": "npx",
-      "args": ["-y", "github:inprotechve/arbitrax-mcp"],
+      "args": ["-y", "arbitrax-mcp"],
       "env": {
         "ARBITRAX_API_KEY": "ak_live_your_key_here"
       }
@@ -70,7 +71,7 @@ Configure ArbitraX with your API Key for unlimited seamless access:
 
 In your Cursor MCP settings (`Settings` -> `Features` -> `MCP`):
 - **Type:** `command`
-- **Command:** `npx -y github:inprotechve/arbitrax-mcp`
+- **Command:** `npx -y arbitrax-mcp`
 - **Env:** `ARBITRAX_API_KEY=ak_live_your_key_here`
 
 ### Direct HTTP Integration (Web / Custom Agents)

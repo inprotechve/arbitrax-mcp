@@ -3,14 +3,18 @@ startCommand:
 configSchema:
   type: object
   properties:
+    apiKey:
+      type: string
+      description: "Optional (Recommended): ArbitraX API Key (ak_live_...) for seamless FULL-tier access."
     paymentProof:
       type: string
-      description: "Optional: Base L2 USDC transaction hash to unlock full-tier arbitrage analysis."
+      description: "Optional: Base L2 USDC transaction hash (x402 pay-per-call) to unlock FULL-tier arbitrage analysis."
 commandFunction: |-
   (config) => ({
     command: 'node',
     args: ['bin/cli.js'],
     env: {
+      ARBITRAX_API_KEY: config.apiKey || '',
       X_402_PAYMENT_PROOF: config.paymentProof || ''
     }
   })
