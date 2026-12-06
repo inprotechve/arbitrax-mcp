@@ -19,8 +19,8 @@ ArbitraX offers two seamless ways to access the **FULL Tier** (deep order-book a
    * **100 Credits Pack (3.00 USDC)**: 100 escaneos completos sin caducidad.
    * **30-Day Pro Pass (15.00 USDC)**: Escaneos ilimitados durante 30 días.
    * Configuras una sola vez tu `ARBITRAX_API_KEY` en tu cliente MCP y consultas sin firmar transacciones en cada prompt.
-2. **x402 Pay-per-call (0.05 USDC en Base L2):**
-   * Diseñado para agentes autónomos M2M (Machine-to-Machine) con billetera automatizada.
+2. **x402-style Pay-per-call (0.05 USDC en Base L2 via `txHash`):**
+   * Diseñado para agentes autónomos M2M con billetera automatizada (protocolo `x402-style-txproof-v1`: envía USDC en Base y reintenta con el header `x-402-payment-proof: <txHash>`).
 
 ---
 
