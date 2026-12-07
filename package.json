@@ -1,7 +1,7 @@
 {
   "name": "arbitrax-mcp",
-  "version": "2.0.0",
-  "description": "Model Context Protocol (MCP) client bridge for ArbitraX: live Polymarket prediction order-book analysis and set arbitrage for AI agents.",
+  "version": "2.0.1",
+  "description": "Model Context Protocol (MCP) client bridge for ArbitraX: live Polymarket prediction order-book analysis and theoretical set arbitrage for AI agents.",
   "main": "bin/cli.js",
   "type": "module",
   "bin": {

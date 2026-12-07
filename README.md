@@ -4,7 +4,7 @@
 [![Glama Discovery](https://glama.ai/mcp/servers/inprotechve/arbitrax-mcp/badge)](https://glama.ai/mcp/servers/inprotechve/arbitrax-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Model Context Protocol (MCP) client bridge for **ArbitraX**: real-time order-book analysis and set arbitrage across mutually-exclusive (neg-risk) Polymarket prediction markets for AI agents.
+Model Context Protocol (MCP) client bridge for **ArbitraX**: real-time order-book analysis and theoretical set arbitrage across mutually-exclusive (neg-risk) Polymarket prediction markets for AI agents.
 
 Connects autonomous AI agents (Claude Desktop, Cursor, AutoGen, custom LLM frameworks) to live prediction order books and liquidity depth via standard MCP stdio or HTTP 402 edge streams.
 
@@ -35,7 +35,7 @@ ArbitraX offers two seamless ways to access the **FULL Tier** (deep order-book a
 
 ### 2. `get_prediction_arbitrage`
 * **Price:** **Free Preview / Full Tier (API Key o 0.05 USDC)**
-* **Description:** Scans live mutually-exclusive (neg-risk) Polymarket events for riskless set arbitrage and statistical mispricing: whether buying one share of every outcome costs less than the \$1 payout, net of estimated taker fees, using live CLOB order books.
+* **Description:** Scans live mutually-exclusive (neg-risk) Polymarket events for theoretical set arbitrage computed on the current order book and statistical mispricing: whether buying one share of every outcome costs less than the \$1 payout, net of estimated taker fees, using live CLOB order books. Multi-leg execution remains subject to price movement, partial fills, and resolution risk.
 * **Tiers:**
   * `tier="preview"` (default, **FREE**): Returns real-time scan statistics, eligible event counts, and headline metrics for the event closest to parity.
   * `tier="full"`: Returns complete order-book analysis across all eligible events with per-outcome best bid/ask, depth, both directions, alpha insights (top mispricings, spread analysis) and annualized yield.
@@ -56,7 +56,7 @@ Configure ArbitraX with your API Key for unlimited seamless access:
   "mcpServers": {
     "arbitrax": {
       "command": "npx",
-      "args": ["-y", "arbitrax-mcp"],
+      "args": ["-y", "arbitrax-mcp@latest"],
       "env": {
         "ARBITRAX_API_KEY": "ak_live_your_key_here"
       }
@@ -71,7 +71,7 @@ Configure ArbitraX with your API Key for unlimited seamless access:
 
 In your Cursor MCP settings (`Settings` -> `Features` -> `MCP`):
 - **Type:** `command`
-- **Command:** `npx -y arbitrax-mcp`
+- **Command:** `npx -y arbitrax-mcp@latest`
 - **Env:** `ARBITRAX_API_KEY=ak_live_your_key_here`
 
 ### Direct HTTP Integration (Web / Custom Agents)
