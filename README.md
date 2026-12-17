@@ -33,7 +33,14 @@ ArbitraX offers two seamless ways to access the **FULL Tier** (deep order-book a
   * `query` (string, required): Search keyword (e.g., `'Fed'`, `'Bitcoin'`, `'election'`).
   * `limit` (number, optional, 1-10, default 5): Maximum number of events to return.
 
-### 2. `get_prediction_arbitrage`
+### 2. `get_event_orderbook`
+* **Price:** **FREE ($0.00)**
+* **Description:** Fetches live CLOB order-book depth (`bestBid`, `bestAsk`, `spread`, `spreadBps`, `midPrice`, and liquidity size) for every outcome of a Polymarket event.
+* **Input Schema:**
+  * `eventId` (string, optional): Polymarket event ID (from `search_prediction_events`).
+  * `query` (string, optional): Keyword to locate the top matching active event if `eventId` is omitted.
+
+### 3. `get_prediction_arbitrage`
 * **Price:** **Free Preview / Full Tier (API Key o 0.05 USDC)**
 * **Description:** Scans live mutually-exclusive (neg-risk) Polymarket events for theoretical set arbitrage computed on the current order book and statistical mispricing: whether buying one share of every outcome costs less than the \$1 payout, net of estimated taker fees, using live CLOB order books. Multi-leg execution remains subject to price movement, partial fills, and resolution risk.
 * **Tiers:**
@@ -42,6 +49,8 @@ ArbitraX offers two seamless ways to access the **FULL Tier** (deep order-book a
 * **Input Schema:**
   * `limit` (number, optional, 1-10, default 5): Number of candidate events to analyze.
   * `tier` (string, optional, `'preview'` | `'full'`, default `'preview'`).
+  * `query` (string, optional): Keyword filter to scan only matching events (e.g., `'Fed'`, `'Bitcoin'`, `'election'`).
+  * `minDepthSets` (number, optional): Minimum top-of-book depth in executable sets (e.g., `50`).
 
 ---
 
