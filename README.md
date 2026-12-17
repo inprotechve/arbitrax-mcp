@@ -52,6 +52,21 @@ ArbitraX offers two seamless ways to access the **FULL Tier** (deep order-book a
   * `query` (string, optional): Keyword filter to scan only matching events (e.g., `'Fed'`, `'Bitcoin'`, `'election'`).
   * `minDepthSets` (number, optional): Minimum top-of-book depth in executable sets (e.g., `50`).
 
+### 4. `get_crypto_funding_arbitrage`
+* **Price:** **Free Preview / Full Tier (API Key or 0.05 USDC)**
+* **Description:** Scans live perpetual funding rates across **Hyperliquid** and **dYdX v4** to detect delta-neutral carry arbitrage (long low-funding venue, short high-funding venue) with annualized APR, mark basis, and estimated break-even days.
+* **Input Schema:**
+  * `symbol` (string, optional): Asset filter (e.g., `'BTC'`, `'ETH'`, `'SOL'`).
+  * `limit` (number, optional, 1-20, default 10): Maximum opportunities to return.
+  * `tier` (string, optional, `'preview'` | `'full'`, default `'preview'`).
+
+### 5. `compare_prediction_markets`
+* **Price:** **FREE ($0.00)**
+* **Description:** Compares live prediction market odds between **Polymarket** and **Kalshi** for a given keyword (`'Fed'`, `'Bitcoin'`, `'Trump'`, `'CPI'`).
+* **Input Schema:**
+  * `query` (string, required): Topic or event keyword.
+  * `limit` (number, optional, 1-10, default 5): Maximum results per venue.
+
 ---
 
 ## 🚀 Installation & Quick Start
