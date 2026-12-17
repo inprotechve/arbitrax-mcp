@@ -4,7 +4,7 @@
     "inprotechve"
   ],
   "name": "ArbitraX",
-  "description": "ArbitraX MCP Client: Real-time Polymarket order-book analysis and set arbitrage for AI agents via HTTP 402 / Base USDC micropayments.",
+  "description": "ArbitraX MCP Server: Real-time Polymarket CLOB order-book analysis, neg-risk set arbitrage, Kalshi cross-market comparison, and Hyperliquid vs dYdX crypto funding arbitrage via API Keys or x402 Base USDC.",
   "type": "mcp_server",
   "status": "active"
 }
